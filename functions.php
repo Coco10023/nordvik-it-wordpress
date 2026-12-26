@@ -20,3 +20,25 @@ function nordvik_it_enqueue_styles() {
 }
 
 add_action( 'wp_enqueue_scripts', 'nordvik_it_enqueue_styles' );
+
+
+/**
+ * Registrerar temats grundläggande funktionalitet. 
+ */
+function nordvik_it_setup() {
+    // Låter WordPress hantera sidtitlar.
+    add_theme_support( 'title-tag' );
+
+
+    // Aktiverar utvalda bilder för bland annat nyheter. 
+    add_theme_support( 'post-thumbnails' );
+
+    // Registrerar webbplatsens huvudmeny. 
+    register_nav_menus(
+        array(
+            'primary' => 'Huvudmeny',
+        )
+    );
+}
+
+add_action( 'after_setup_theme', 'nordvik_it_setup' );
