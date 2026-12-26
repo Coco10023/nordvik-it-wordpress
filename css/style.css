@@ -1,0 +1,581 @@
+/* Grafisk profil */
+:root {
+    --primary: #2563eb;
+    --dark: #0f172a;
+    --accent: #38bdf8;
+    --light: #f1f5f9;
+    --white: #ffffff;
+    --text: #334155;
+}
+
+/* Grundläggande styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--white);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background-color: var(--dark);
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo img {
+    width: 200px;
+    display: block;
+}
+
+/* Navigationsmeny */
+.main-nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.main-nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: var(--accent);
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, var(--dark), #1e3a8a);
+    color: var(--white);
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    max-width: 750px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Knappar */
+.button {
+    display: inline-block;
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 14px 26px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark);
+    color: var(--white);
+    padding: 30px 0;
+    text-align: center;
+}
+
+/* Responsiv design */
+@media (max-width: 850px) {
+    .header-content {
+        flex-direction: column;
+    }
+
+    .main-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+}
+
+
+/* Hero-bakgrund */
+.hero {
+    background:
+        linear-gradient(
+            rgba(15, 23, 42, 0.90),
+            rgba(15, 23, 42, 0.65)
+        ),
+        url("../images/hero.png") center / cover no-repeat;
+}
+
+/* Gemensamma sektioner */
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--dark);
+    margin-bottom: 40px;
+}
+
+/* Tjänster */
+.services {
+    background-color: var(--light);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background-color: var(--white);
+    border-top: 4px solid var(--primary);
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.service-card h3 {
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    margin-bottom: 20px;
+}
+
+.service-card a {
+    color: var(--primary);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.service-card a:hover {
+    text-decoration: underline;
+}
+
+/* Företagspresentation */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 50px;
+}
+
+.about-grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.about-grid h2 {
+    color: var(--dark);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.about-grid p {
+    margin-bottom: 20px;
+}
+
+/* Kontaktbanner */
+.contact-banner {
+    background-color: #1e3a8a;
+    color: var(--white);
+    text-align: center;
+    padding: 60px 0;
+}
+
+.contact-banner h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.contact-banner p {
+    margin-bottom: 25px;
+}
+
+/* Responsiv startsida */
+@media (max-width: 768px) {
+    .services-grid,
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-padding {
+        padding: 50px 0;
+    }
+}
+
+
+/* Gemensamt sidhuvud för undersidor */
+.page-hero {
+    background: linear-gradient(135deg, var(--dark), #1e3a8a);
+    color: var(--white);
+    text-align: center;
+    padding: 70px 0;
+}
+
+.page-hero h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 15px;
+}
+
+.page-hero p {
+    font-size: 1.1rem;
+}
+
+/* Tjänstesida */
+.service-list {
+    display: grid;
+    gap: 40px;
+}
+
+.service-detail {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 40px;
+    background-color: var(--light);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.service-detail img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+.service-info {
+    padding: 30px;
+}
+
+.service-info h2 {
+    color: var(--dark);
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.service-info p {
+    margin-bottom: 20px;
+}
+
+.service-info ul {
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.service-info li {
+    margin-bottom: 8px;
+}
+
+/* Responsiv tjänstesida */
+@media (max-width: 768px) {
+    .service-detail {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .service-detail img {
+        height: 240px;
+        min-height: 0;
+    }
+
+    .service-info {
+        padding: 25px;
+    }
+}
+
+
+/* Personal */
+.team {
+    background-color: var(--light);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.team-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.team-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.team-info {
+    padding: 25px;
+}
+
+.team-info h3 {
+    color: var(--dark);
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.team-role {
+    color: var(--primary);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Responsiv personalpresentation */
+@media (max-width: 900px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Nyhetssida */
+.news {
+    background-color: var(--light);
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.news-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.news-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.news-content {
+    padding: 25px;
+}
+
+.news-content time {
+    display: block;
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.news-content h3 {
+    color: var(--dark);
+    font-size: 1.4rem;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+/* Responsiv nyhetssida */
+@media (max-width: 900px) {
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Kontaktsida */
+.contact-section {
+    background-color: var(--light);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+    gap: 40px;
+}
+
+.contact-info,
+.contact-form {
+    background-color: var(--white);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.contact-info h3 {
+    color: var(--dark);
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
+/* Kontaktformulär */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    font: inherit;
+    background-color: var(--white);
+    color: var(--text);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    font-weight: bold;
+    width: 100%;
+}
+
+.form-note {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* Responsiv kontaktsida */
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 25px;
+    }
+}
+
+
+/* Dokumentation av AI-användning */
+.ai-section {
+    background-color: var(--light);
+}
+
+.ai-content {
+    max-width: 900px;
+    display: grid;
+    gap: 25px;
+}
+
+.ai-card {
+    background-color: var(--white);
+    padding: 35px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.ai-card h2 {
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.ai-card p {
+    margin-bottom: 15px;
+}
+
+.ai-card p:last-child {
+    margin-bottom: 0;
+}
+
+.ai-card ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.ai-card li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    .ai-card {
+        padding: 20px;
+    }
+}
