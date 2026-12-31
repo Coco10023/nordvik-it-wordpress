@@ -630,3 +630,11 @@ main > .wp-block-group {
 .service-detail .wp-block-image img {
     display: block;
 }
+
+
+/* Anpassning av personalpresentationens WordPress-block */
+.team-grid > .team-card,
+.team-card > .wp-block-image,
+.team-card > .team-info {
+    margin: 0;
+}
