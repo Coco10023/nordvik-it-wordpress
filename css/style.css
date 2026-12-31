@@ -614,3 +614,19 @@ main > .wp-block-group {
 .contact-banner .wp-block-buttons {
     justify-content: center;
 }
+
+
+/* Anpassning av tjänstesidans WordPress-block */
+.service-list > .service-detail,
+.service-detail > .wp-block-image,
+.service-detail > .service-info {
+    margin: 0;
+}
+
+.service-detail > .wp-block-image {
+    align-self: stretch;
+}
+
+.service-detail .wp-block-image img {
+    display: block;
+}

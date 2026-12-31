@@ -39,6 +39,9 @@ function nordvik_it_setup() {
             'primary' => 'Huvudmeny',
         )
     );
+
+    // Aktiverar utdrag för undersidor.
+    add_post_type_support( 'page', 'excerpt' );
 }
 
 add_action( 'after_setup_theme', 'nordvik_it_setup' );
