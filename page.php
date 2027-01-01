@@ -1,27 +1,27 @@
-<?php 
+<?php
 /**
  * Standardmall för webbplatsens undersidor.
- * 
+ *
  * @package Nordvik_IT
  */
 
 get_header();
 ?>
 
-<main class = "container section-padding">
+<main class="container section-padding">
 
-    <?php while ( have_posts() ) : ?>
-        <?php the_post(); ?>
+	<?php while ( have_posts() ) : ?>
+		<?php the_post(); ?>
 
-        <article <?php post_class(); ?>>
+		<article <?php post_class(); ?>>
 
-            <h1><?php the_title(); ?></h1>
+			<h1><?php the_title(); ?></h1>
 
-            <?php the_content(); ?>
+			<?php the_content(); ?>
 
-        </article>
+		</article>
 
-    <?php endwhile; ?>
+	<?php endwhile; ?>
 
 </main>
 

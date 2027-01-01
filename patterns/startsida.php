@@ -1,48 +1,49 @@
-<?php 
+<?php
 /**
- * Title: Nordvik-IT - Startsida 
+ * Title: Nordvik IT - Startsida
  * Slug: nordvik-it/startsida
  * Categories: featured
  * Post Types: page
- * 
- * @package Nordvik_IT 
+ *
+ * @package Nordvik_IT
  */
 ?>
 
-<!-- wp:group {"tagName": "section", "className": "hero"} -->
- <section class = "wp-block-group hero">
+<!-- wp:group {"tagName":"section","className":"hero"} -->
+<section class="wp-block-group hero">
 
-    <!-- wp:group {"className": "container"} -->
-        <div class = "wp-block-group container">
+	<!-- wp:group {"className":"container"} -->
+	<div class="wp-block-group container">
 
-            <!-- wp:heading {"level":1} -->
-             <h1 class = "wp-block-heading">Smarta IT-lösningar för en enklare vardag</h1>
-             <!-- /wp:heading -->
+		<!-- wp:heading {"level":1} -->
+		<h1 class="wp-block-heading">Smarta IT-lösningar för en enklare vardag</h1>
+		<!-- /wp:heading -->
 
-             <!-- wp:paragraph -->
-              <p>Vi hjälper privatpersoner och företag med datorservice, IT-support och stabila nätverkslösningar.</p>
-            <!-- /wp:paragraph -->
+		<!-- wp:paragraph -->
+		<p>Vi hjälper privatpersoner och företag med datorservice, IT-support och stabila nätverkslösningar.</p>
+		<!-- /wp:paragraph -->
 
-            <!-- wp:buttons -->
-             <div class = "wp-block-buttons">
-                <!-- wp:button -->
-                 <div class = "wp-block-button">
-                    <a class = "wp-block-button__link wp-element-button" href = "<?php echo esc_url( home_url( '/tjanster/') ); ?>">Upptäck våra tjänster</a>
-                 </div>
-                 <!-- /wp:button -->
-             </div>
-             <!-- /wp:buttons -->
+		<!-- wp:buttons -->
+		<div class="wp-block-buttons">
+			<!-- wp:button -->
+			<div class="wp-block-button">
+				<a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/tjanster/' ) ); ?>">Upptäck våra tjänster</a>
+			</div>
+			<!-- /wp:button -->
+		</div>
+		<!-- /wp:buttons -->
 
-        </div>
-        <!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
 
- </section>
+</section>
 <!-- /wp:group -->
 
 
-<!-- wp:group {"tagName": "section", "className": "services section-padding"} -->
- <section class = "wp-block-group services section-padding">
-    <!-- wp:group {"className":"container"} -->
+<!-- wp:group {"tagName":"section","className":"services section-padding"} -->
+<section class="wp-block-group services section-padding">
+
+	<!-- wp:group {"className":"container"} -->
 	<div class="wp-block-group container">
 
 		<!-- wp:heading {"className":"section-title"} -->
@@ -192,5 +193,3 @@
 
 </section>
 <!-- /wp:group -->
-
- 
