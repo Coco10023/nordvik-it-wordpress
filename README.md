@@ -13,7 +13,9 @@ IT-support och nätverkslösningar för privatpersoner och företag.
 
 ## Publicerad webbplats
 
-Länk läggs till efter publicering.
+[Besök Nordvik IT](https://studenter.miun.se/~frde2500/nordvik-it-wp/)
+
+Webbplatsen är publicerad på Mittuniversitetets studentserver.
 
 ## Funktionalitet
 
