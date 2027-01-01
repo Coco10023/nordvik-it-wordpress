@@ -687,3 +687,9 @@ main > .wp-block-group {
 .contact-grid > .contact-form {
     margin: 0;
 }
+
+
+/* Anpassning av AI-sidans WordPress-block */
+.ai-content > .ai-card {
+    margin: 0;
+}
