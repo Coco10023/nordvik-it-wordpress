@@ -693,3 +693,45 @@ main > .wp-block-group {
 .ai-content > .ai-card {
     margin: 0;
 }
+
+
+/* Sidmall med sidopanel */
+.sidebar-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+.sidebar-content > .section-padding {
+    padding: 0;
+}
+
+.site-sidebar {
+    background-color: var(--light);
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.site-sidebar .widget {
+    margin-bottom: 25px;
+}
+
+.site-sidebar h2 {
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.site-sidebar ul {
+    padding-left: 20px;
+}
+
+.site-sidebar a {
+    color: var(--primary);
+}
+
+@media (max-width: 768px) {
+    .sidebar-layout {
+        grid-template-columns: 1fr;
+    }
+}
