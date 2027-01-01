@@ -680,3 +680,10 @@ main > .wp-block-group {
     color: var(--dark);
     margin-bottom: 15px;
 }
+
+
+/* Anpassning av kontaktsidans WordPress-block */
+.contact-grid > .contact-info,
+.contact-grid > .contact-form {
+    margin: 0;
+}
