@@ -735,3 +735,16 @@ main > .wp-block-group {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* Länk till integritetspolicy */
+footer .privacy-policy-link {
+    display: inline-block;
+    color: var(--white);
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+footer .privacy-policy-link:hover {
+    text-decoration: underline;
+}

@@ -13,7 +13,7 @@ get_header();
     <?php while ( have_posts() ) : ?>
         <?php the_post(); ?>
 
-        <article <?php the_post(); ?>>
+        <article <?php post_class(); ?>>
 
             <h1><?php the_title(); ?></h1>
 

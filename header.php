@@ -10,7 +10,7 @@
 
     <head>
         <meta charset = "<?php bloginfo( 'charset' ); ?>">
-        <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+        <meta name = "viewport" content = "width=device-width, initial-scale = 1.0">
 
         <?php if (! has_site_icon() ) : ?>
             <link rel = "icon" type = "image/svg+xml"
@@ -28,7 +28,7 @@
             <div class = "container header-content">
 
                 <a href = "<?php echo esc_url( home_url( '/' ) ); ?>" class = "logo">
-                    <img src = "<?php esc_url(get_template_directory_uri() . '/images/logo.svg' ); ?>"
+                    <img src = "<?php echo esc_url(get_template_directory_uri() . '/images/logo.svg' ); ?>"
                     alt = "<?php echo esc_attr(get_bloginfo( 'name' ) ); ?>">
                 </a>
 
@@ -47,6 +47,3 @@
             </div>
         </header>
 
-    </body>
-
-</html>
